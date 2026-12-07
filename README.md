@@ -1,29 +1,39 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-banner.svg">
-  <img src="assets/profile-banner.webp" width="100%" alt="Thiago Lorena, systems analyst and software developer. Animated terminal with a blinking cursor and moving circuit paths.">
+  <img src="assets/profile-banner.webp" width="100%" alt="Thiago Lorena, systems analyst and software developer. Animated terminal introducing my work on APIs, apps, and automation.">
 </picture>
 
-I build APIs, apps, and automation tools. I work on data models, system integrations, and user interfaces for web and mobile.
+[Projects](#featured-projects) · [All repositories](https://github.com/thiagolorena?tab=repositories) · [GitHub activity](https://github.com/thiagolorena#js-contribution-activity)
 
-## Languages and tools
+---
+
+## Metrics and languages
+
+<img src="assets/dashboard.svg" width="100%" alt="GitHub metrics and language stack. 11 public repositories, five featured projects, and four language groups: TypeScript, Dart, Shell, and SQL and PL/SQL.">
+
+---
+
+## Contribution snake
+
+<img src="assets/contribution-snake.svg" width="100%" alt="A snake moves through a GitHub contribution grid, collecting squares along the way.">
+
+*Sample contribution grid.* <!-- snake-preview -->
+
+---
+
+## Toolbox
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/stack.svg">
-  <img src="assets/stack.webp" width="100%" alt="Animated language cards. TypeScript for APIs and web, Dart for mobile apps, shell scripting for Linux automation, and SQL and PL/SQL for database work.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/toolbox.svg">
+  <img src="assets/toolbox.webp" width="100%" alt="Animated toolbox featuring TypeScript, Flutter, NestJS, Prisma, MySQL, Git, and Linux.">
 </picture>
-
-**Backend and databases** · NestJS, Prisma, MySQL  
-**Mobile and game development** · Flutter, Unity  
-**Development tools** · Linux, Git
 
 ## Featured projects
 
 | Project | Description | Technologies |
 | --- | --- | --- |
-| **Potatos Platform** | A platform for managing events, registrations, standings, and championship results. | TypeScript · NestJS · Prisma |
+| **Potatos Platform** | Event management, registrations, standings, and results for championships. | TypeScript · NestJS · Prisma |
 | [**Potatos App**](https://github.com/thiagolorena/potatosapp) | A mobile app for drivers to check schedules and standings, with a dashboard for organizers. | Dart · Flutter · NestJS |
 | [**Shell Script**](https://github.com/thiagolorena/Shell-Script) | A collection of Linux shell scripts. | Shell |
 | [**PL/SQL Scripts**](https://github.com/thiagolorena/PL-SQL-Scripts) | A collection of PL/SQL database scripts. | PL/SQL |
 | [**ScapeShip Game**](https://github.com/thiagolorena/ScapeShip-Game) | An indie game built in Unity. | Unity |
-
-[View public repositories ↗](https://github.com/thiagolorena?tab=repositories)
