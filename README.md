@@ -18,8 +18,6 @@
   <img src="assets/contribution-snake.gif" width="100%" alt="A snake moves through a GitHub contribution grid, collecting squares along the way.">
 </picture>
 
-<sub>Sample contribution grid.</sub> <!-- snake-preview -->
-
 ---
 
 ## Toolbox
