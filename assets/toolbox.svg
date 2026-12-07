@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="218" viewBox="0 0 960 218" role="img" aria-labelledby="toolbox-title toolbox-desc">
+  <title id="toolbox-title">Toolbox</title>
+  <desc id="toolbox-desc">TypeScript, Flutter, NestJS, Prisma, MySQL, Git, and Linux.</desc>
+  <style>
+    text{font-family:"Cascadia Code",Consolas,monospace;fill:#edf5fc;font-size:14px;text-anchor:middle}
+    .tile{fill:#162535;stroke:#355063}.chip{animation:float 3.6s ease-in-out infinite;animation-delay:var(--delay,0s)}
+    .light{animation:status 3.6s ease-in-out infinite;animation-delay:var(--delay,0s)}
+    @keyframes float{0%,58%,100%{transform:translateY(0)}29%{transform:translateY(-10px)}}
+    @keyframes status{0%,58%,100%{opacity:.28}29%{opacity:1}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect x="1" y="1" width="958" height="216" rx="16" fill="#101b28" stroke="#344c60" stroke-width="2"/>
+  <path d="M29 35h365m172 0h365" stroke="#304556"/><text x="480" y="40" style="font-size:13px;letter-spacing:4px;fill:#a3f2ba">TOOLBOX</text>
+  <g transform="translate(78 111)" style="--delay:0s" color="#8ecdfc">
+    <g class="chip"><rect class="tile" x="-38" y="-38" width="76" height="76" rx="15"/><rect x="-23" y="-23" width="46" height="46" rx="7" fill="#3178c6"/><text x="2" y="10" style="font-size:23px;font-weight:700">TS</text></g>
+    <text y="66">TypeScript</text><circle class="light" cy="83" r="3" fill="currentColor"/>
+  </g>
+  <g transform="translate(212 111)" style="--delay:-.45s" color="#84dfec">
+    <g class="chip"><rect class="tile" x="-38" y="-38" width="76" height="76" rx="15"/><path d="m-25 2 22-24h18L-16 10zM-12 14l15-16h16L-3 21z" fill="#84dfec"/><path d="m-3 21 9-9 13 12H2z" fill="#488af2"/></g>
+    <text y="66">Flutter</text><circle class="light" cy="83" r="3" fill="currentColor"/>
+  </g>
+  <g transform="translate(346 111)" style="--delay:-.9s" color="#ff879e">
+    <g class="chip"><rect class="tile" x="-38" y="-38" width="76" height="76" rx="15"/><path d="m-23 0 12-20h22L23 0 11 20h-22z" fill="#492d40" stroke="currentColor" stroke-width="2"/><path d="M-8 9V-9L8 9V-9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text y="66">NestJS</text><circle class="light" cy="83" r="3" fill="currentColor"/>
+  </g>
+  <g transform="translate(480 111)" style="--delay:-1.35s" color="#c6b4ff">
+    <g class="chip"><rect class="tile" x="-38" y="-38" width="76" height="76" rx="15"/><path d="m-23 12 20-34 24 39-37 8z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="m-3-22-13 47 37-8z" fill="#c6b4ff" fill-opacity=".24" stroke="currentColor" stroke-width="2"/></g>
+    <text y="66">Prisma</text><circle class="light" cy="83" r="3" fill="currentColor"/>
+  </g>
+  <g transform="translate(614 111)" style="--delay:-1.8s" color="#8ecdfc">
+    <g class="chip"><rect class="tile" x="-38" y="-38" width="76" height="76" rx="15"/><g fill="none" stroke="currentColor" stroke-width="2.5"><ellipse cy="-16" rx="21" ry="8"/><path d="M-21-16v31c0 11 42 11 42 0v-31M-21-1c0 11 42 11 42 0"/></g></g>
+    <text y="66">MySQL</text><circle class="light" cy="83" r="3" fill="currentColor"/>
+  </g>
+  <g transform="translate(748 111)" style="--delay:-2.25s" color="#ff9b7e">
+    <g class="chip"><rect class="tile" x="-38" y="-38" width="76" height="76" rx="15"/><rect x="-18" y="-18" width="36" height="36" rx="6" transform="rotate(45)" fill="#ff9b7e"/><path d="M-9-11v22m0-14 19 12" fill="none" stroke="#172534" stroke-width="3"/><g fill="#172534"><circle cx="-9" cy="-11" r="3.5"/><circle cx="-9" cy="11" r="3.5"/><circle cx="10" cy="9" r="3.5"/></g></g>
+    <text y="66">Git</text><circle class="light" cy="83" r="3" fill="currentColor"/>
+  </g>
+  <g transform="translate(882 111)" style="--delay:-2.7s" color="#ffcc83">
+    <g class="chip"><rect class="tile" x="-38" y="-38" width="76" height="76" rx="15"/><path d="M-15 18c-8-8-5-18 2-24 2-2 0-17 13-17S11-8 13-6c7 6 10 16 2 24z" fill="#0d1420" stroke="#8198ab"/><ellipse cy="6" rx="11" ry="14" fill="#e5eff5"/><circle cx="-4" cy="-13" r="2" fill="#e5eff5"/><circle cx="4" cy="-13" r="2" fill="#e5eff5"/><path d="m-5-8 5-3 5 3-5 3z" fill="currentColor"/><ellipse cx="-10" cy="18" rx="8" ry="4" transform="rotate(-15 -10 18)" fill="currentColor"/><ellipse cx="10" cy="18" rx="8" ry="4" transform="rotate(15 10 18)" fill="currentColor"/></g>
+    <text y="66">Linux</text><circle class="light" cy="83" r="3" fill="currentColor"/>
+  </g>
+</svg>
