@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="342" viewBox="0 0 960 342" role="img" aria-labelledby="dashboard-title dashboard-desc">
+  <title id="dashboard-title">GitHub metrics and language stats</title>
+  <desc id="dashboard-desc">11 public repositories and four language groups.</desc>
+  <style>
+    svg{font-size:16px}
+    text{font-family:"Cascadia Code",Consolas,monospace;fill:#e6eff8}
+    .muted{fill:#a9bacc}.number{font-size:43px;font-weight:700}.title{font-size:18px;font-weight:700}.green{fill:#a3f2ba}.amber{fill:#ffcc83}.blue{fill:#8ecdfc}.purple{fill:#c6b4ff}
+  </style>
+  <rect x="1" y="1" width="958" height="340" rx="16" fill="#101b28" stroke="#344c60" stroke-width="2"/>
+  <path d="M1 55h958M505 1v340" fill="none" stroke="#344c60"/>
+  <text class="title green" x="29" y="36">GitHub metrics</text>
+  <text class="title green" x="534" y="36">Language stack</text>
+  <text x="29" y="96" class="title">Thiago Lorena <tspan class="muted" font-size="14"> / @thiagolorena</tspan></text>
+
+  <g transform="translate(29 124)">
+    <rect width="213" height="96" rx="8" fill="#172a39"/><text class="number green" x="14" y="50">11</text><text class="muted" x="14" y="77" font-size="12">Public repos</text>
+  </g>
+  <g transform="translate(262 124)">
+    <rect width="213" height="96" rx="8" fill="#172a39"/><text class="number purple" x="14" y="50">04</text><text class="muted" x="14" y="77" font-size="12">Language groups</text>
+  </g>
+  <text class="muted" x="29" y="262">APIs  ·  Mobile  ·  Data  ·  Automation</text>
+  <text class="muted" x="29" y="300" font-size="13">Public repository snapshot · Dec 2026</text>
+
+  <g transform="translate(535 86)">
+    <rect y="-7" width="10" height="10" rx="2" class="blue"/><text x="24" y="4">TypeScript</text><text x="390" y="4" text-anchor="end" class="muted">APIs &amp; web</text>
+    <path d="M0 25h395" stroke="#2e4353"/>
+    <rect y="47" width="10" height="10" rx="2" class="green"/><text x="24" y="58">Dart</text><text x="390" y="58" text-anchor="end" class="muted">Mobile apps</text>
+    <path d="M0 79h395" stroke="#2e4353"/>
+    <rect y="101" width="10" height="10" rx="2" class="purple"/><text x="24" y="112">Shell</text><text x="390" y="112" text-anchor="end" class="muted">Linux automation</text>
+    <path d="M0 133h395" stroke="#2e4353"/>
+    <rect y="155" width="10" height="10" rx="2" class="amber"/><text x="24" y="166">SQL / PL/SQL</text><text x="390" y="166" text-anchor="end" class="muted">Databases</text>
+    <path d="M0 187h395" stroke="#2e4353"/>
+  </g>
+  <text x="535" y="300" class="muted" font-size="13">Tools and frameworks featured below</text>
+</svg>
