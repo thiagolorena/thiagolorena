@@ -13,8 +13,6 @@
 
 ---
 
-## Contribution snake
-
 <img src="assets/contribution-snake.svg" width="100%" alt="A snake moves through a GitHub contribution grid, collecting squares along the way.">
 
 ---
